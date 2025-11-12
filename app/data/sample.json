@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "The Amazing Spider-Man", "issue_number": 16, "publisher": "Marvel", "year": 1966, "condition": "F", "value": 40.00, "for_trade": false, "cover": "/comic_images/asm_16.jpg"},
+  { "id": 2, "name": "The Amazing Spider-Man", "issue_number": 301, "publisher": "Marvel", "year": 1988, "condition": "NM/M", "value": 300.00, "for_trade": true, "cover": "/comic_images/asm_301.jpg"},
+  { "id": 3, "name": "The Amazing Spider-Man", "issue_number": 302, "publisher": "Marvel", "year": 1988, "condition": "NM/M", "value": 30.00, "for_trade": true, "cover": "/comic_images/asm_302.jpg"}
+]

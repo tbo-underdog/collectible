@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1",
+    "name": "The Amazing Spider-Man",
+    "issue_number": 16,
+    "publisher": "Marvel",
+    "year": 1966,
+    "condition": "F",
+    "value": 40,
+    "for_trade": false,
+    "need": true,
+    "cover_variant": "Direct Edition",
+    "cover": "/comic_images/asm/asm_16.jpg"
+  },
+  {
+    "id": "3",
+    "name": "The Amazing Spider-Man",
+    "issue_number": 302,
+    "publisher": "Marvel",
+    "year": 1988,
+    "condition": "NM/M",
+    "value": 30,
+    "for_trade": true,
+    "need": false,
+    "cover_variant": "Direct Edition",
+    "cover": "/comic_images/asm_302.jpg"
+  },
+  {
+    "id": "uDbnVTUykQtBssZ7joMki",
+    "name": "Mighty Morphin Power Rangers",
+    "issue_number": 1,
+    "publisher": "Boom! Studios",
+    "year": 2016,
+    "condition": "NM",
+    "value": 7,
+    "for_trade": false,
+    "need": false,
+    "cover_variant": "Direct Edition",
+    "cover": "/comic_images/mmpr_1.jpg"
+  }
+]
